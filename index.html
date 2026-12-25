@@ -7,6 +7,11 @@
   <title>墨景 — 書道文字見本</title>
   <style>
     @import url('https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@400;500;600;700;900&family=Yuji+Boku&family=Yuji+Mai&family=Yuji+Syuku&display=swap');
+    @import url('https://fontsapi.zeoseven.com/2205/main/result.css');
+    @import url('https://fontsapi.zeoseven.com/2202/main/result.css');
+    @import url('https://fontsapi.zeoseven.com/2201/main/result.css');
+    @import url('https://fontsapi.zeoseven.com/822/main/result.css');
+    @import url('https://fontsapi.zeoseven.com/957/main/result.css');
     :root{--paper:#f2ecde;--paper2:#e9e1d1;--ink:#26231f;--muted:#777166;--line:#d8d0c0;--accent:#93473a;--white:#faf7ef;--shadow:0 20px 55px #433a2812}
     *{box-sizing:border-box} body{margin:0;background:var(--paper);color:var(--ink);font-family:'Noto Serif JP','Yu Mincho','Hiragino Mincho ProN',serif;min-height:100vh}
     button,input,select{font:inherit} button{cursor:pointer}
@@ -26,11 +31,11 @@
     .toggle-row{display:flex;align-items:center;justify-content:space-between;font-size:12px}.toggle{appearance:none;width:38px;height:21px;border-radius:99px;background:#d9d2c4;position:relative;transition:.2s;margin:0}.toggle:after{content:'';position:absolute;left:3px;top:3px;width:15px;height:15px;border-radius:50%;background:white;transition:.2s;box-shadow:0 1px 3px #0002}.toggle:checked{background:var(--accent)}.toggle:checked:after{transform:translateX(17px)}
     .preview{background:#e7dfcf;border:1px solid #d9d0bf;padding:14px;min-height:580px;position:relative}.preview-top{height:39px;display:flex;align-items:center;justify-content:space-between;padding:0 9px;color:#777064;font:10px system-ui;letter-spacing:.14em}.preview-top .live{display:flex;align-items:center;gap:7px}.dot{width:6px;height:6px;background:#73816b;border-radius:50%}.paper{height:calc(100% - 39px);min-height:525px;background-color:#f8f3e8;background-image:radial-gradient(#958a7420 .55px,transparent .65px);background-size:5px 5px;box-shadow:0 2px 10px #54483215;display:flex;align-items:center;justify-content:center;overflow:hidden;position:relative}.paper.grid:before,.paper.grid:after{content:'';position:absolute;inset:10%;pointer-events:none}.paper.grid:before{border:1px solid #9d77682c}.paper.grid:after{background:linear-gradient(90deg,transparent calc(50% - .5px),#9d77682b calc(50% - .5px),#9d77682b calc(50% + .5px),transparent calc(50% + .5px)),linear-gradient(transparent calc(50% - .5px),#9d77682b calc(50% - .5px),#9d77682b calc(50% + .5px),transparent calc(50% + .5px))}
     .sample{z-index:1;position:relative;text-align:center;white-space:pre-wrap;overflow-wrap:anywhere;line-height:1.65;letter-spacing:.12em;max-width:82%;max-height:80%;transition:font-size .15s,color .15s;filter:drop-shadow(1px 1px 0 currentColor)}.sample.vertical{writing-mode:vertical-rl;text-orientation:upright;max-width:82%;max-height:80%;}
-    .sample.style-kaisho{font-family:'Yuji Syuku','Yuji Mai','Noto Serif JP',serif;font-weight:400;font-style:normal;letter-spacing:.08em}
-    .sample.style-gyosho{font-family:'Yuji Mai','Yuji Syuku','Noto Serif JP',serif;font-weight:400;font-style:normal;letter-spacing:.04em}
-    .sample.style-sosho{font-family:'Yuji Boku','Yuji Mai','Noto Serif JP',serif;font-weight:400;font-style:normal;letter-spacing:0}
-    .sample.style-reisho{font-family:'Yuji Boku','Yuji Syuku','Noto Serif JP',serif;font-weight:400;font-style:normal;letter-spacing:.2em;transform:scaleX(1.06)}
-    .sample.style-tensho{font-family:'Yuji Syuku','Yuji Boku','Noto Serif JP',serif;font-weight:400;font-style:normal;letter-spacing:.24em;transform:scaleX(.94)}
+    .sample.style-kaisho{font-family:'KouzanMouhituFont','Yuji Syuku','Yuji Mai','Noto Serif JP',serif;font-weight:400;font-style:normal;letter-spacing:.04em}
+    .sample.style-gyosho{font-family:'KouzanGyousho','Yuji Mai','Yuji Syuku','Noto Serif JP',serif;font-weight:400;font-style:normal;letter-spacing:.02em}
+    .sample.style-sosho{font-family:'KouzanBrushFontSousyo','Yuji Boku','Yuji Mai','Noto Serif JP',serif;font-weight:400;font-style:normal;letter-spacing:0}
+    .sample.style-reisho{font-family:'青柳隷書しも','KouzanMouhituFont','Yuji Syuku','Noto Serif JP',serif;font-weight:400;font-style:normal;letter-spacing:.02em}
+    .sample.style-tensho{font-family:'Jingfeng_ZSKSS','KouzanMouhituFont','Yuji Syuku','Noto Serif JP',serif;font-weight:400;font-style:normal;letter-spacing:.06em}
     .style-help{font-size:10px;line-height:1.7;color:var(--muted);margin:8px 0 0}
     .actions{display:flex;gap:10px;margin-top:14px}.action{height:43px;border:1px solid var(--line);background:var(--white);color:var(--ink);padding:0 17px;font-size:12px;letter-spacing:.07em}.action.primary{background:var(--ink);border-color:var(--ink);color:#f8f3e8;flex:1}.action:hover{opacity:.84}.action span{margin-right:8px}
     footer{display:flex;justify-content:space-between;border-top:1px solid var(--line);margin-top:32px;padding-top:15px;font:10px system-ui;color:#938b7d;letter-spacing:.06em}
@@ -50,7 +55,7 @@
         <section class="panel" aria-label="文字見本の設定">
           <div class="panel-title"><span class="num">01</span>文字をととのえる</div>
           <div class="field"><div class="field-head"><label for="text">お手本の文字</label><small id="count">4 / 20</small></div><input id="text" class="text-input" maxlength="20" value="一期一会" aria-label="お手本の文字"></div>
-          <div class="field"><div class="field-head"><label for="style">書体</label></div><select id="style"><option value="kaisho">楷書 — 端正で読みやすい</option><option value="gyosho">行書 — やわらかな流れ</option><option value="sosho">草書 — のびやかな筆致</option><option value="reisho">隷書 — 古雅でゆったり</option><option value="tensho">篆書 — おおらかで古雅</option></select><p class="style-help">佑字シリーズの毛筆フォントを使った見本です。書体ごとの伝統的な字形と完全に一致しない場合があります。</p></div>
+          <div class="field"><div class="field-head"><label for="style">書体</label></div><select id="style"><option value="kaisho">楷書 — 端正で読みやすい</option><option value="gyosho">行書 — やわらかな流れ</option><option value="sosho">草書 — のびやかな筆致</option><option value="reisho">隷書 — 古雅でゆったり</option><option value="tensho">篆書 — おおらかで古雅</option></select><p class="style-help">書体ごとの毛筆フォントを読み込みます。篆書はフォントにない文字が別書体になることがあります。</p></div>
           <div class="field"><div class="field-head"><label for="size">文字の大きさ</label><small>見本サイズ</small></div><div class="range-wrap"><input id="size" type="range" min="28" max="112" value="64"><span class="range-value" id="sizeValue">64 px</span></div></div>
           <div class="field"><div class="field-head">文字の向き</div><div class="segmented"><button type="button" data-orient="horizontal">横書き</button><button type="button" class="active" data-orient="vertical">縦書き</button></div></div>
           <div class="field"><div class="field-head">墨の色</div><div class="swatches"><button class="swatch selected" data-ink="black" aria-label="濃墨"></button><button class="swatch" data-ink="soft" aria-label="淡墨"></button><button class="swatch" data-ink="red" aria-label="朱墨"></button></div></div>
