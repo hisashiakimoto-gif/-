@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f2ecde">
+  <title>墨景 — 書道文字見本</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@400;500;600;700;900&display=swap');
+    :root{--paper:#f2ecde;--paper2:#e9e1d1;--ink:#26231f;--muted:#777166;--line:#d8d0c0;--accent:#93473a;--white:#faf7ef;--shadow:0 20px 55px #433a2812}
+    *{box-sizing:border-box} body{margin:0;background:var(--paper);color:var(--ink);font-family:'Noto Serif JP','Yu Mincho','Hiragino Mincho ProN',serif;min-height:100vh}
+    button,input,select{font:inherit} button{cursor:pointer}
+    .shell{max-width:1240px;margin:auto;padding:26px 42px 52px}
+    header{display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line);padding:0 0 20px}
+    .brand{display:flex;align-items:center;gap:12px}.seal{width:37px;height:37px;display:grid;place-items:center;background:var(--accent);color:#fff8ec;font-size:20px;line-height:1}.brand-name{font-size:17px;letter-spacing:.18em;font-weight:600}.brand-sub{font-family:system-ui,sans-serif;font-size:10px;color:var(--muted);letter-spacing:.15em;margin-top:3px}
+    .header-note{font-size:12px;color:var(--muted);letter-spacing:.08em}
+    main{padding-top:40px}.intro{display:flex;justify-content:space-between;align-items:end;margin-bottom:25px}.eyebrow{font-family:system-ui,sans-serif;font-size:10px;color:var(--accent);letter-spacing:.24em;text-transform:uppercase;margin-bottom:9px}.intro h1{font-size:clamp(25px,3vw,35px);font-weight:500;letter-spacing:.11em;margin:0}.intro p{font-size:12px;color:var(--muted);margin:10px 0 0;letter-spacing:.05em}.hint{font-size:11px;color:var(--muted);padding-bottom:5px}
+    .workspace{display:grid;grid-template-columns:330px minmax(0,1fr);gap:24px;align-items:stretch}
+    .panel{background:var(--white);border:1px solid #e4ddcf;box-shadow:var(--shadow);padding:25px 24px}
+    .panel-title{display:flex;align-items:center;gap:10px;font-size:14px;letter-spacing:.1em;font-weight:600;margin-bottom:22px}.num{font:11px system-ui;color:var(--accent);border:1px solid #d5b6aa;border-radius:50%;width:23px;height:23px;display:grid;place-items:center}
+    .field{margin:0 0 21px}.field-head{display:flex;justify-content:space-between;align-items:center;font-size:12px;margin-bottom:9px;letter-spacing:.04em}.field-head small{color:var(--muted);font:11px system-ui}.text-input{width:100%;height:46px;border:1px solid var(--line);background:#fffdf8;padding:0 12px;outline:none;color:var(--ink);font-size:17px;letter-spacing:.1em}.text-input:focus,select:focus{border-color:#9d6659;box-shadow:0 0 0 3px #93473a12}
+    select{height:42px;width:100%;border:1px solid var(--line);background:#fffdf8;padding:0 11px;color:var(--ink);outline:none;font-size:13px}
+    .range-wrap{display:flex;align-items:center;gap:12px}.range-wrap input{flex:1;accent-color:var(--accent)}.range-value{font:11px system-ui;color:var(--muted);width:40px;text-align:right}
+    .segmented{display:grid;grid-template-columns:1fr 1fr;border:1px solid var(--line);padding:3px;background:#f6f1e8}.segmented button{height:34px;border:0;background:transparent;color:var(--muted);font-size:12px}.segmented button.active{background:var(--white);color:var(--accent);box-shadow:0 1px 5px #241d1518}
+    .swatches{display:flex;gap:10px}.swatch{width:29px;height:29px;border:2px solid transparent;border-radius:50%;padding:0;outline:1px solid transparent;outline-offset:2px}.swatch.selected{outline-color:var(--accent)}.swatch[data-ink="black"]{background:#25231f}.swatch[data-ink="soft"]{background:#62584c}.swatch[data-ink="red"]{background:#93473a}
+    .toggle-row{display:flex;align-items:center;justify-content:space-between;font-size:12px}.toggle{appearance:none;width:38px;height:21px;border-radius:99px;background:#d9d2c4;position:relative;transition:.2s;margin:0}.toggle:after{content:'';position:absolute;left:3px;top:3px;width:15px;height:15px;border-radius:50%;background:white;transition:.2s;box-shadow:0 1px 3px #0002}.toggle:checked{background:var(--accent)}.toggle:checked:after{transform:translateX(17px)}
+    .preview{background:#e7dfcf;border:1px solid #d9d0bf;padding:14px;min-height:580px;position:relative}.preview-top{height:39px;display:flex;align-items:center;justify-content:space-between;padding:0 9px;color:#777064;font:10px system-ui;letter-spacing:.14em}.preview-top .live{display:flex;align-items:center;gap:7px}.dot{width:6px;height:6px;background:#73816b;border-radius:50%}.paper{height:calc(100% - 39px);min-height:525px;background-color:#f8f3e8;background-image:radial-gradient(#958a7420 .55px,transparent .65px);background-size:5px 5px;box-shadow:0 2px 10px #54483215;display:flex;align-items:center;justify-content:center;overflow:hidden;position:relative}.paper.grid:before,.paper.grid:after{content:'';position:absolute;inset:10%;pointer-events:none}.paper.grid:before{border:1px solid #9d77682c}.paper.grid:after{background:linear-gradient(90deg,transparent calc(50% - .5px),#9d77682b calc(50% - .5px),#9d77682b calc(50% + .5px),transparent calc(50% + .5px)),linear-gradient(transparent calc(50% - .5px),#9d77682b calc(50% - .5px),#9d77682b calc(50% + .5px),transparent calc(50% + .5px))}
+    .sample{z-index:1;position:relative;text-align:center;white-space:pre-wrap;overflow-wrap:anywhere;line-height:1.65;letter-spacing:.12em;max-width:82%;max-height:80%;transition:font-size .15s,color .15s;filter:drop-shadow(1px 1px 0 currentColor)}.sample.vertical{writing-mode:vertical-rl;text-orientation:upright;max-width:82%;max-height:80%;}
+    .sample.style-kaisho{font-family:'Yu Mincho','Hiragino Mincho ProN','Noto Serif JP',serif;font-weight:700}.sample.style-gyosho{font-family:'Hiragino Mincho ProN','Yu Mincho','Noto Serif JP',serif;font-weight:500;font-style:italic;letter-spacing:.07em}.sample.style-sosho{font-family:'KouzanBrushFont','Hiragino Mincho ProN','Yu Mincho',serif;font-weight:400;font-style:italic;letter-spacing:.02em;transform:skew(-4deg)}.sample.style-reisho{font-family:'Yu Mincho','Noto Serif JP',serif;font-weight:600;letter-spacing:.2em}.sample.style-mincho{font-family:'Noto Serif JP','Yu Mincho',serif;font-weight:500}
+    .actions{display:flex;gap:10px;margin-top:14px}.action{height:43px;border:1px solid var(--line);background:var(--white);color:var(--ink);padding:0 17px;font-size:12px;letter-spacing:.07em}.action.primary{background:var(--ink);border-color:var(--ink);color:#f8f3e8;flex:1}.action:hover{opacity:.84}.action span{margin-right:8px}
+    footer{display:flex;justify-content:space-between;border-top:1px solid var(--line);margin-top:32px;padding-top:15px;font:10px system-ui;color:#938b7d;letter-spacing:.06em}
+    @media(max-width:780px){.shell{padding:20px 18px 38px}.header-note,.hint{display:none}.intro{margin-bottom:19px}.workspace{grid-template-columns:1fr;gap:14px}.panel{padding:20px}.preview{min-height:460px}.paper{min-height:405px}.field{margin-bottom:17px}footer{gap:12px;flex-wrap:wrap}}
+    @media print{body{background:white}.shell{padding:0;max-width:none}header,.intro,.panel,.preview-top,.actions,footer{display:none!important}.workspace{display:block}.preview{border:0;background:white;padding:0;min-height:0}.paper{height:100vh;min-height:0;box-shadow:none;background-color:white}.paper.grid:before,.paper.grid:after{inset:9%}}
+  </style>
+</head>
+<body>
+  <div class="shell">
+    <header>
+      <div class="brand"><div class="seal">墨</div><div><div class="brand-name">墨景</div><div class="brand-sub">SHODO TYPE STUDIO</div></div></div>
+      <div class="header-note">書く前に、文字と向き合う。</div>
+    </header>
+    <main>
+      <div class="intro"><div><div class="eyebrow">CALLIGRAPHY PRACTICE</div><h1>書の文字見本</h1><p>文字を入力して、筆づかいのイメージを整えましょう。</p></div><div class="hint">プレビューは印刷してお手本にできます</div></div>
+      <div class="workspace">
+        <section class="panel" aria-label="文字見本の設定">
+          <div class="panel-title"><span class="num">01</span>文字をととのえる</div>
+          <div class="field"><div class="field-head"><label for="text">お手本の文字</label><small id="count">4 / 20</small></div><input id="text" class="text-input" maxlength="20" value="一期一会" aria-label="お手本の文字"></div>
+          <div class="field"><div class="field-head"><label for="style">書体</label></div><select id="style"><option value="kaisho">楷書 — 端正で読みやすい</option><option value="gyosho">行書 — やわらかな流れ</option><option value="sosho">草書 — のびやかな筆致</option><option value="reisho">隷書 — 古雅でゆったり</option><option value="mincho">明朝 — 骨格を確認</option></select></div>
+          <div class="field"><div class="field-head"><label for="size">文字の大きさ</label><small>見本サイズ</small></div><div class="range-wrap"><input id="size" type="range" min="28" max="112" value="64"><span class="range-value" id="sizeValue">64 px</span></div></div>
+          <div class="field"><div class="field-head">文字の向き</div><div class="segmented"><button type="button" data-orient="horizontal">横書き</button><button type="button" class="active" data-orient="vertical">縦書き</button></div></div>
+          <div class="field"><div class="field-head">墨の色</div><div class="swatches"><button class="swatch selected" data-ink="black" aria-label="濃墨"></button><button class="swatch" data-ink="soft" aria-label="淡墨"></button><button class="swatch" data-ink="red" aria-label="朱墨"></button></div></div>
+          <div class="toggle-row"><label for="grid">中心線を表示</label><input id="grid" class="toggle" type="checkbox" checked></div>
+        </section>
+        <section class="preview" aria-label="文字見本プレビュー">
+          <div class="preview-top"><span>PREVIEW / お手本</span><span class="live"><i class="dot"></i> LIVE</span></div>
+          <div id="paper" class="paper grid"><div id="sample" class="sample vertical style-kaisho">一期一会</div></div>
+        </section>
+      </div>
+      <div class="actions"><button id="print" class="action primary"><span>⌑</span>印刷してお手本にする</button><button id="reset" class="action"><span>↺</span>リセット</button></div>
+    </main>
+    <footer><span>墨景 — 書の練習を、もっと自分らしく。</span><span>表示される書体は、お使いの端末のフォント環境により異なります。</span></footer>
+  </div>
+  <script>
+    const textInput=document.querySelector('#text'), sample=document.querySelector('#sample'), styleInput=document.querySelector('#style'), sizeInput=document.querySelector('#size'), sizeValue=document.querySelector('#sizeValue'), paper=document.querySelector('#paper');
+    const setText=()=>{sample.textContent=textInput.value||'文字を入力';document.querySelector('#count').textContent=`${textInput.value.length} / 20`};
+    textInput.addEventListener('input',setText);
+    styleInput.addEventListener('change',()=>{sample.className=sample.className.replace(/style-\w+/,'')+` style-${styleInput.value}`});
+    sizeInput.addEventListener('input',()=>{sample.style.fontSize=`${sizeInput.value}px`;sizeValue.textContent=`${sizeInput.value} px`});
+    document.querySelectorAll('[data-orient]').forEach(button=>button.addEventListener('click',()=>{document.querySelectorAll('[data-orient]').forEach(b=>b.classList.toggle('active',b===button));sample.classList.toggle('vertical',button.dataset.orient==='vertical')}));
+    const colors={black:'#25231f',soft:'#62584c',red:'#93473a'};
+    document.querySelectorAll('.swatch').forEach(button=>button.addEventListener('click',()=>{document.querySelectorAll('.swatch').forEach(b=>b.classList.toggle('selected',b===button));sample.style.color=colors[button.dataset.ink]}));
+    document.querySelector('#grid').addEventListener('change',e=>paper.classList.toggle('grid',e.target.checked));
+    document.querySelector('#print').addEventListener('click',()=>window.print());
+    document.querySelector('#reset').addEventListener('click',()=>{textInput.value='一期一会';styleInput.value='kaisho';sizeInput.value=64;sample.className='sample vertical style-kaisho';sample.style.fontSize='64px';sample.style.color=colors.black;sizeValue.textContent='64 px';document.querySelector('#grid').checked=true;paper.classList.add('grid');document.querySelectorAll('[data-orient]').forEach(b=>b.classList.toggle('active',b.dataset.orient==='vertical'));document.querySelectorAll('.swatch').forEach(b=>b.classList.toggle('selected',b.dataset.ink==='black'));setText()});
+    sample.style.fontSize='64px';
+  </script>
+</body>
+</html>
